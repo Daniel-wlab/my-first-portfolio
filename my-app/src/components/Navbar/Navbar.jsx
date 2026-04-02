@@ -6,7 +6,7 @@ import { Link } from 'react-scroll'
 import menu_open from '../../assets/menu_open.svg'
 import menu_close from '../../assets/menu_close.svg'
 
-const Navbar = () => {
+const Navbar = ({ theme, onToggleTheme }) => {
   const [menu, setMenu] = useState("home");
   const [isOpen, setIsOpen] = useState(false);
 
@@ -19,6 +19,9 @@ const Navbar = () => {
     <div className='nav-bar'>
 
 
+      <button className="theme-toggle" onClick={onToggleTheme} aria-label="Toggle theme">
+        {theme === 'dark' ? '☀️' : '🌙'}
+      </button>
       <img
         src={menu_open}
         alt="Open menu"

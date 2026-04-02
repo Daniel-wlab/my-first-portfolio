@@ -37,13 +37,13 @@ const Contact = () => {
   return (
     <div id='contact' className='contact'>
         <div className="contact-title">
-            <h1>Get in touh</h1>
+            <h1>Get in touch</h1>
             <img src={theme} alt="" />
         </div>
         <div className="contact-section">
             <div className="contact-left">
                 <h1>💬 Let’s Talk</h1>
-                <p>I'm currently avaliable to take on new projects, so feel free to send me a message about anything that you want me to work on. You can contact anytime.</p>
+                <p>I'm currently available to take on new projects, so feel free to send me a message about anything that you want me to work on. You can contact me anytime.</p>
                 <div className="contact-details">
                     <div className="contact-detail">
                         <img src={mail_icon} alt="" /> <p>Karangaian2@gmail.com</p>
@@ -67,7 +67,7 @@ const Contact = () => {
                 <input type="Email" placeholder='Enter your email' name='email'/>
                 <label htmlFor="">Write your message here</label>
                 <textarea name="message" rows="8" placeholder='Enter your message'></textarea>
-                <button  type='submit'className="conatct-submit">Submit now</button>
+                <button type='submit' className="contact-submit">Submit now</button>
             </form>
         </div>
 
